@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    // Layout de Arquivos
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Ambiente (Node.js moderno)
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ESNext"],
+    "types": ["node"],
+
+    // Saídas para Debug e Desenvolvimento
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Interoperabilidade e Módulos
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,  
+
+    // Checagem de Tipos Estrita
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    
+    // MUDANÇAS AQUI:
+    "noEmit": false, // Permitir a geração de arquivos
+    "skipLibCheck": true
+    
+    // "allowImportingTsExtensions": true  <-- REMOVIDO (Incompatível com geração de arquivos)
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
